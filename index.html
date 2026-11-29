@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self' https://world.openfoodfacts.org; font-src 'self'; worker-src 'self'; media-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="ShrinkLedger: snap your grocery receipts and follow the price per 100 g of the things you buy again and again. It flags packages that quietly shrink and unit prices that creep up. Receipts are read on your device and your data stays there.">
+  <meta name="theme-color" content="#0f766e">
+  <title>ShrinkLedger</title>
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#/basket"><img src="icons/icon.svg" alt="" width="28" height="28">ShrinkLedger</a>
+      <nav aria-label="Main">
+        <a href="#/basket" data-view="basket">Basket</a>
+        <a href="#/add" data-view="add">Add</a>
+        <a href="#/alerts" data-view="alerts">Alerts <span id="nav-alerts" class="badge urgent hidden"></span></a>
+        <a href="#/receipts" data-view="receipts">Receipts</a>
+        <a href="#/settings" data-view="settings">Settings</a>
+      </nav>
+    </div>
+  </header>
+  <main id="view" tabindex="-1"><p class="empty">Loading…</p></main>
+  <div id="modal" class="modal hidden"></div>
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  <footer>Package sizes from <a href="https://world.openfoodfacts.org" target="_blank" rel="noopener noreferrer">Open Food Facts</a> (ODbL), entered by volunteers. Your receipts stay in this browser. Not affiliated with any retailer or with Open Food Facts.</footer>
+  <noscript><p class="empty">ShrinkLedger needs JavaScript.</p></noscript>
+</body>
+</html>

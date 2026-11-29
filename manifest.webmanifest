@@ -1,0 +1,14 @@
+{
+  "name": "ShrinkLedger: is your basket shrinking?",
+  "short_name": "ShrinkLedger",
+  "description": "Snap grocery receipts, follow the unit price of your repeat buys, and get flagged when a package quietly shrinks.",
+  "start_url": "./#/basket",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0c1715",
+  "theme_color": "#0f766e",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
